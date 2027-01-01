@@ -22,8 +22,9 @@ function main() {
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(path.join(DIST, 'data'), { recursive: true });
 
-  for (const f of ['index.html', 'style.css', 'app.js']) {
-    fs.copyFileSync(path.join(PUBLIC_DIR, f), path.join(DIST, f));
+  for (const f of ['index.html', 'style.css', 'app.js', 'manifest.json', 'sw.js', 'icon-192.png', 'icon-512.png']) {
+    const src = fs.existsSync(path.join(PUBLIC_DIR, f)) ? path.join(PUBLIC_DIR, f) : path.join(DIST, f);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(DIST, f));
   }
   fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 

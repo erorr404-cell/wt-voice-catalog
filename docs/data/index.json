@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T09:45:05.039Z",
+ "generatedAt": "2027-01-01T10:42:58.231Z",
  "gameSoundDir": "D:/SteamLibrary/steamapps/common/War Thunder/sound",
  "categories": [
   {
@@ -30,16 +30,16 @@
  ],
  "totals": {
   "nations": 10,
-  "voices": 26,
-  "phrases": 54138,
-  "samples": 152759
+  "voices": 20,
+  "phrases": 36228,
+  "samples": 106000
  },
  "nations": [
   {
    "id": "usa",
    "name": "США",
-   "items": 7002,
-   "variants": 17608,
+   "items": 3505,
+   "variants": 8804,
    "voices": [
     {
      "code": "en_us",
@@ -182,157 +182,14 @@
        "from": "en"
       }
      ]
-    },
-    {
-     "code": "sm_us",
-     "name": "Английский (США) — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 3497,
-     "variants": 8804,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 264,
-       "variants": 1256,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 7
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 134
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 42
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 27
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 220,
-       "variants": 1965,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 47
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "en"
-      },
-      {
-       "id": "naval",
-       "name": "Флот",
-       "items": 505,
-       "variants": 2148,
-       "roles": [
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 166
-        },
-        {
-         "id": "officer",
-         "name": "Офицер",
-         "count": 228
-        },
-        {
-         "id": "sailor",
-         "name": "Матрос",
-         "count": 111
-        }
-       ],
-       "from": "en_us"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 49,
-       "variants": 935,
-       "roles": [],
-       "from": "en"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 2459,
-       "variants": 2500,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 1808
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 585
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 38
-        }
-       ],
-       "from": "en"
-      }
-     ]
     }
    ]
   },
   {
    "id": "germany",
    "name": "Германия",
-   "items": 6693,
-   "variants": 15790,
+   "items": 3610,
+   "variants": 9040,
    "voices": [
     {
      "code": "de",
@@ -477,138 +334,14 @@
        ]
       }
      ]
-    },
-    {
-     "code": "sm_de",
-     "name": "Немецкий — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 3083,
-     "variants": 6750,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 265,
-       "variants": 1318,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 7
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 134
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 43
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 27
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 214,
-       "variants": 1947,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 41
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "de"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 50,
-       "variants": 931,
-       "roles": [],
-       "from": "de"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 2554,
-       "variants": 2554,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 1905
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 578
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "radio",
-         "name": "Радио",
-         "count": 7
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 36
-        }
-       ],
-       "from": "de"
-      }
-     ]
     }
    ]
   },
   {
    "id": "ussr",
    "name": "СССР",
-   "items": 7447,
-   "variants": 18307,
+   "items": 3726,
+   "variants": 9145,
    "voices": [
     {
      "code": "ru",
@@ -753,162 +486,14 @@
        ]
       }
      ]
-    },
-    {
-     "code": "sm_ru",
-     "name": "Русский — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 3721,
-     "variants": 9162,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 264,
-       "variants": 1259,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 7
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 134
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 42
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 27
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 220,
-       "variants": 1965,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 47
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "ru"
-      },
-      {
-       "id": "naval",
-       "name": "Флот",
-       "items": 433,
-       "variants": 2258,
-       "roles": [
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 155
-        },
-        {
-         "id": "officer",
-         "name": "Офицер",
-         "count": 186
-        },
-        {
-         "id": "sailor",
-         "name": "Матрос",
-         "count": 92
-        }
-       ],
-       "from": "ru"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 50,
-       "variants": 926,
-       "roles": [],
-       "from": "ru"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 2754,
-       "variants": 2754,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 2056
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 592
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "radio",
-         "name": "Радио",
-         "count": 40
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 38
-        }
-       ],
-       "from": "ru"
-      }
-     ]
     }
    ]
   },
   {
    "id": "uk",
    "name": "Великобритания",
-   "items": 14742,
-   "variants": 38346,
+   "items": 11135,
+   "variants": 29090,
    "voices": [
     {
      "code": "en",
@@ -1387,157 +972,14 @@
        ]
       }
      ]
-    },
-    {
-     "code": "sm_uk",
-     "name": "Английский (Великобритания) — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 3607,
-     "variants": 9256,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 262,
-       "variants": 1252,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 7
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 131
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 43
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 27
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 220,
-       "variants": 1965,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 47
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "en"
-      },
-      {
-       "id": "naval",
-       "name": "Флот",
-       "items": 617,
-       "variants": 2604,
-       "roles": [
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 165
-        },
-        {
-         "id": "officer",
-         "name": "Офицер",
-         "count": 241
-        },
-        {
-         "id": "sailor",
-         "name": "Матрос",
-         "count": 211
-        }
-       ],
-       "from": "en"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 49,
-       "variants": 935,
-       "roles": [],
-       "from": "en"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 2459,
-       "variants": 2500,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 1808
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 585
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 38
-        }
-       ],
-       "from": "en"
-      }
-     ]
     }
    ]
   },
   {
    "id": "japan",
    "name": "Япония",
-   "items": 5453,
-   "variants": 20456,
+   "items": 3153,
+   "variants": 12999,
    "voices": [
     {
      "code": "jp",
@@ -1825,162 +1267,14 @@
        ]
       }
      ]
-    },
-    {
-     "code": "sm_jp",
-     "name": "Японский — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 2300,
-     "variants": 7457,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 252,
-       "variants": 1196,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 5
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 129
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 39
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 25
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 214,
-       "variants": 1947,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 41
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "jp"
-      },
-      {
-       "id": "naval",
-       "name": "Флот",
-       "items": 513,
-       "variants": 2121,
-       "roles": [
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 167
-        },
-        {
-         "id": "officer",
-         "name": "Офицер",
-         "count": 236
-        },
-        {
-         "id": "sailor",
-         "name": "Матрос",
-         "count": 110
-        }
-       ],
-       "from": "jp"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 62,
-       "variants": 934,
-       "roles": [],
-       "from": "jp"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 1259,
-       "variants": 1259,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 615
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 563
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "radio",
-         "name": "Радио",
-         "count": 18
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 35
-        }
-       ],
-       "from": "jp"
-      }
-     ]
     }
    ]
   },
   {
    "id": "china",
    "name": "Китай",
-   "items": 3421,
-   "variants": 10693,
+   "items": 1719,
+   "variants": 5363,
    "voices": [
     {
      "code": "zh",
@@ -2095,125 +1389,6 @@
          "count": 35
         }
        ]
-      }
-     ]
-    },
-    {
-     "code": "sm_zh",
-     "name": "Китайский — альт. озвучка",
-     "alt": true,
-     "subtree": null,
-     "items": 1702,
-     "variants": 5330,
-     "cats": [
-      {
-       "id": "ground",
-       "name": "Наземная техника",
-       "items": 268,
-       "variants": 1277,
-       "roles": [
-        {
-         "id": "chief",
-         "name": "Старший командир",
-         "count": 7
-        },
-        {
-         "id": "commander",
-         "name": "Командир",
-         "count": 135
-        },
-        {
-         "id": "driver",
-         "name": "Механик-водитель",
-         "count": 44
-        },
-        {
-         "id": "gunner",
-         "name": "Наводчик",
-         "count": 29
-        },
-        {
-         "id": "loader",
-         "name": "Заряжающий",
-         "count": 28
-        },
-        {
-         "id": "artillery",
-         "name": "Артиллерия",
-         "count": 24
-        },
-        {
-         "id": "aviation",
-         "name": "Авиация",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "id": "common",
-       "name": "Радио и авиация",
-       "items": 214,
-       "variants": 1947,
-       "roles": [
-        {
-         "id": "radio",
-         "name": "Радиокоманды",
-         "count": 71
-        },
-        {
-         "id": "pilot",
-         "name": "Пилот (оповещения)",
-         "count": 41
-        },
-        {
-         "id": "mission",
-         "name": "Задание и бой",
-         "count": 68
-        },
-        {
-         "id": "numbers",
-         "name": "Числа и дистанции",
-         "count": 34
-        }
-       ],
-       "from": "zh"
-      },
-      {
-       "id": "chat",
-       "name": "Боевой чат",
-       "items": 49,
-       "variants": 935,
-       "roles": [],
-       "from": "zh"
-      },
-      {
-       "id": "dialogs",
-       "name": "Кампания и обучение",
-       "items": 1171,
-       "variants": 1171,
-       "roles": [
-        {
-         "id": "campaign",
-         "name": "Кампания",
-         "count": 545
-        },
-        {
-         "id": "tutorial",
-         "name": "Обучение",
-         "count": 563
-        },
-        {
-         "id": "streak",
-         "name": "Серии убийств",
-         "count": 28
-        },
-        {
-         "id": "other",
-         "name": "Прочее",
-         "count": 35
-        }
-       ],
-       "from": "zh"
       }
      ]
     }

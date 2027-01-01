@@ -32,17 +32,7 @@ export const NATIONS = [
     id: 'usa',
     name: 'США',
     voices: [
-      {
-        code: 'en_us',
-        name: 'Английский (США)',
-        inherit: { common: 'en', chat: 'en', dialogs: 'en' },
-      },
-      {
-        code: 'sm_us',
-        name: 'Английский (США) — альт. озвучка',
-        alt: true,
-        inherit: { common: 'en', chat: 'en', dialogs: 'en', naval: 'en_us' },
-      },
+      { code: 'en_us', name: 'Английский (США)', inherit: { common: 'en', chat: 'en', dialogs: 'en' } },
     ],
   },
   {
@@ -50,7 +40,6 @@ export const NATIONS = [
     name: 'Германия',
     voices: [
       { code: 'de', name: 'Немецкий' },
-      { code: 'sm_de', name: 'Немецкий — альт. озвучка', alt: true, inherit: { common: 'de', chat: 'de', dialogs: 'de' } },
     ],
   },
   {
@@ -58,7 +47,6 @@ export const NATIONS = [
     name: 'СССР',
     voices: [
       { code: 'ru', name: 'Русский' },
-      { code: 'sm_ru', name: 'Русский — альт. озвучка', alt: true, inherit: { common: 'ru', naval: 'ru', chat: 'ru', dialogs: 'ru' } },
     ],
   },
   {
@@ -69,7 +57,6 @@ export const NATIONS = [
       { code: 'en_au', name: 'Английский (Австралия)', subtree: 'Австралия', inherit: { common: 'en', naval: 'en', chat: 'en', dialogs: 'en' } },
       { code: 'en_za', name: 'Английский (ЮАР)', subtree: 'ЮАР', inherit: { common: 'en', naval: 'en', chat: 'en', dialogs: 'en' } },
       { code: 'hi', name: 'Хинди (Индия)', subtree: 'Индия' },
-      { code: 'sm_uk', name: 'Английский (Великобритания) — альт. озвучка', alt: true, inherit: { common: 'en', naval: 'en', chat: 'en', dialogs: 'en' } },
     ],
   },
   {
@@ -79,7 +66,6 @@ export const NATIONS = [
       { code: 'jp', name: 'Японский' },
       { code: 'th', name: 'Тайский (Таиланд)', subtree: 'Таиланд', inherit: { common: 'en', chat: 'en' } },
       { code: 'id', name: 'Индонезийский (Индонезия)', subtree: 'Индонезия' },
-      { code: 'sm_jp', name: 'Японский — альт. озвучка', alt: true, inherit: { common: 'jp', naval: 'jp', chat: 'jp', dialogs: 'jp' } },
     ],
   },
   {
@@ -87,7 +73,6 @@ export const NATIONS = [
     name: 'Китай',
     voices: [
       { code: 'zh', name: 'Китайский' },
-      { code: 'sm_zh', name: 'Китайский — альт. озвучка', alt: true, inherit: { common: 'zh', chat: 'zh', dialogs: 'zh' } },
     ],
   },
   {
