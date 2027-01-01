@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# extracted game audio (huge; rebuilt locally from the game files, published as chunk packs)
+public/audio/
+
+# packed audio chunks (pushed to the separate audio data repository)
+pack-out/
+
+# local test build directory (the published site is built into docs/)
+dist/
+
+# logs and local scratch files
+*.log
+w.err
+w.out
+inspect*.mjs

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>War Thunder — Каталог реплик экипажа</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e9a23b'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='%231a1206'%3EWT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">WT</div>
+        <div>
+          <h1>Каталог реплик экипажа</h1>
+          <p class="sub" id="stats">Загрузка…</p>
+        </div>
+      </div>
+      <div class="lang-box">
+        <label for="lang">Нация и озвучка</label>
+        <select id="lang" aria-label="Нация и язык озвучки"></select>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls wrap">
+    <nav class="tabs" id="tabs" aria-label="Категории"></nav>
+    <div class="search-row">
+      <div class="search-wrap">
+        <span class="search-ico" aria-hidden="true">⌕</span>
+        <input id="search" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Поиск: огонь, цель, reload, координаты, 1000…">
+      </div>
+      <button id="clear" class="ghost" title="Сбросить поиск и фильтры">Сбросить</button>
+    </div>
+    <div class="chips" id="roles" aria-label="Фильтр по роли"></div>
+    <div class="meta" id="meta"></div>
+  </div>
+
+  <main class="wrap" id="list">
+    <div class="empty">Загрузка каталога…</div>
+  </main>
+
+  <footer class="foot wrap">
+    <p>Озвучка извлечена из локальных файлов игры (FMOD-банки <code>sound/_crew_dialogs_*</code>, <code>dialogs_chat_*</code> и <code>_dialogs_*</code>).
+    Права на аудио принадлежат Gaijin Entertainment. Каталог неофициальный и сделан для ознакомления.</p>
+  </footer>
+
+  <div class="player" id="player" hidden>
+    <div class="player-inner wrap">
+      <div class="p-info">
+        <div class="p-label" id="p-label">—</div>
+        <div class="p-key" id="p-key"></div>
+      </div>
+      <div class="p-controls">
+        <button class="p-btn" id="p-prev" title="Предыдущий дубль">⏮</button>
+        <button class="p-btn p-play" id="p-play" title="Играть / пауза">▶</button>
+        <button class="p-btn" id="p-next" title="Следующий дубль">⏭</button>
+      </div>
+      <div class="p-progress">
+        <span class="p-time" id="p-cur">0:00</span>
+        <div class="bar" id="p-bar"><div class="bar-fill" id="p-fill"></div></div>
+        <span class="p-time" id="p-dur">0:00</span>
+      </div>
+      <div class="p-side">
+        <select id="p-speed" title="Скорость">
+          <option value="0.5">0.5×</option>
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+        </select>
+        <a class="p-btn" id="p-dl" download title="Скачать OGG">⭳</a>
+        <button class="p-btn" id="p-close" title="Остановить">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <audio id="audio" preload="none"></audio>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
